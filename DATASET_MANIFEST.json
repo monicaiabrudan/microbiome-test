@@ -1,0 +1,77 @@
+﻿{
+    "dataset_name":  "WCS Human Gut Microbiome Metagenomics 2026 - Module 1 (8 GB RAM / 30 GB Disk Edition)",
+    "source_module":  "https://github.com/WCSCourses/Human_Gut_Microbiome_Metagenomics_2026/tree/may-2026/course_modules_2026/Module1_Data%20download_QC_and_decontamination",
+    "target_hardware":  {
+                            "ram_gb":  8,
+                            "disk_gb":  30,
+                            "estimated_peak_ram_gb":  1,
+                            "estimated_total_working_disk_gb":  1.1
+                        },
+    "human_reference":  {
+                            "assembly":  "GRCh38 / hg38",
+                            "source_url":  "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/chromosomes/chr22.fa.gz",
+                            "region":  "chr22:20000001-30000000",
+                            "length_bp":  10000000,
+                            "n_bases":  0,
+                            "gc_pct":  47.33,
+                            "fasta_file":  "REFERENCE/hg38_chr22_10Mb.fa",
+                            "fasta_bytes":  10166758,
+                            "fasta_sha256":  "d5b0d224c44078f3622a17f395158e5d706f11526893cc1381eac7c19e51bf87",
+                            "fasta_gz_file":  "REFERENCE/hg38_chr22_10Mb.fa.gz",
+                            "fasta_gz_bytes":  3016057,
+                            "fasta_gz_sha256":  "6cfead05069a6035d374d60f473f7de3a033f1885a00e07b00f7d2f4a1830163"
+                        },
+    "samples":  [
+                    {
+                        "sample_id":  "SRR30598619",
+                        "total_read_pairs":  150000,
+                        "read_length_bp":  151,
+                        "microbial_read_pairs":  127500,
+                        "human_read_pairs":  22500,
+                        "human_contamination_pct":  15,
+                        "human_source_region":  "hg38 chr22:20000001-30000000 (10 Mb)",
+                        "screened_background_pairs":  21,
+                        "adapter_containing_r1_reads":  7127,
+                        "r1_file":  "RAW_READS/SRR30598619_1.fastq.gz",
+                        "r1_bytes":  12577138,
+                        "r1_sha256":  "c4fd75e71c885beae0bfafebb97f342d2b14db1ca4fd7b886ffa86bd1770274b",
+                        "r2_file":  "RAW_READS/SRR30598619_2.fastq.gz",
+                        "r2_bytes":  12550028,
+                        "r2_sha256":  "ea9def55632f40fd9c3ea589699813ebede3c44e4bf748ce0a7883f50631da8f"
+                    },
+                    {
+                        "sample_id":  "SRR30598621",
+                        "total_read_pairs":  150000,
+                        "read_length_bp":  151,
+                        "microbial_read_pairs":  142500,
+                        "human_read_pairs":  7500,
+                        "human_contamination_pct":  5,
+                        "human_source_region":  "hg38 chr22:20000001-30000000 (10 Mb)",
+                        "screened_background_pairs":  23,
+                        "adapter_containing_r1_reads":  7719,
+                        "r1_file":  "RAW_READS/SRR30598621_1.fastq.gz",
+                        "r1_bytes":  12535537,
+                        "r1_sha256":  "79e7b69d0bdc530f2637d6f7a8dbf74d10c3ba527a8274e2feec6eaa0ea3e49b",
+                        "r2_file":  "RAW_READS/SRR30598621_2.fastq.gz",
+                        "r2_bytes":  12775232,
+                        "r2_sha256":  "c0ae20f5652b0bb15760cd24f56bf7bea570c477e05fa5dd6b20f3dad5a0580b"
+                    },
+                    {
+                        "sample_id":  "SRR30598622",
+                        "total_read_pairs":  150000,
+                        "read_length_bp":  151,
+                        "microbial_read_pairs":  60000,
+                        "human_read_pairs":  90000,
+                        "human_contamination_pct":  60,
+                        "human_source_region":  "hg38 chr22:20000001-30000000 (10 Mb)",
+                        "screened_background_pairs":  18,
+                        "adapter_containing_r1_reads":  4977,
+                        "r1_file":  "RAW_READS/SRR30598622_1.fastq.gz",
+                        "r1_bytes":  12744845,
+                        "r1_sha256":  "2d04fd264f109ba7d4cd10f059c4fd259d4884afc33ae1af3d5a4cccc5850ac7",
+                        "r2_file":  "RAW_READS/SRR30598622_2.fastq.gz",
+                        "r2_bytes":  13018102,
+                        "r2_sha256":  "db32ba4c60d894c90e7e8a5a8a76ca739d6237b2317605b351bc7e998676a43c"
+                    }
+                ]
+}
